@@ -111,4 +111,4 @@ AI assistance (Claude) is used in three of the project's sanctioned ways:
 - [x] Notebook wired (`LABEL_MAP`, Groq `SYSTEM_PROMPT`)
 - [x] M4 baseline (Groq) accuracy 0.750 · M5 fine-tune accuracy 0.563 (regression, hot_take
   class collapsed — analyzed in README)
-- [ ] M6 add sample-classification confidences · record demo
+- [x] M6 add sample-classification confidences · record demo

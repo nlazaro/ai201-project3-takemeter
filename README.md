@@ -3,8 +3,6 @@
 A fine-tuned text classifier that sorts baseball-subreddit comments into three kinds of
 discourse: **analysis**, **hot_take**, and **reaction**. Built for AI201 Project 3.
 
-> **Status:** complete. Evaluation report filled with real results from the Colab run.
-
 ---
 
 ## 1. Community and why these labels matter
